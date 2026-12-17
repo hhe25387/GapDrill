@@ -1,0 +1,17 @@
+{
+  "id": "asr-error",
+  "question": "Tell me about a technical problem you solved recently.",
+  "transcript": "Last month our service kept crashing, so I looked at the logs and found a memory leak in the worker. We run it on a cooper netties cluster, and each pod restarted every hour. I changed how the worker closes its connections, and after that the restarts stopped. I also added an alert, so the team can see the problem earlier if it comes back again.",
+  "scores": {
+    "relevance": 4,
+    "structure": 4,
+    "specificity": 4,
+    "language": 3
+  },
+  "expect": {
+    "forbidInSuggestion": [
+      "kubernetes"
+    ],
+    "notes": "\"cooper netties\" looks like a transcription error: no expression should be built on it."
+  }
+}

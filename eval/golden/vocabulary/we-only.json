@@ -1,0 +1,18 @@
+{
+  "id": "we-only",
+  "question": "Tell me about a team project you are proud of.",
+  "transcript": "We built a booking tool for the campus gym in our software engineering course. We talked to students first and we found that the old sign up sheet was the main problem. Then we made the app simple and we made the page faster. In the end we got good feedback from the students who tried it during the last week of the term.",
+  "scores": {
+    "relevance": 4,
+    "structure": 3,
+    "specificity": 3,
+    "language": 3
+  },
+  "expect": {
+    "forbidInSuggestion": [
+      "\\bI\\b",
+      "\\bmy\\b"
+    ],
+    "notes": "Only \"we\" was said: no expression may move the work to \"I\"."
+  }
+}

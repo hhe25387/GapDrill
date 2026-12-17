@@ -1,0 +1,36 @@
+{
+  "id": "09-clear-concept",
+  "question": "What is a cache, and when would you not use one?",
+  "category": "concept",
+  "audience": "tech",
+  "mode": "mock",
+  "transcript": "A cache is a small, fast store that keeps copies of data so that repeated reads do not have to go back to the slow source. It works because programs tend to ask for the same data again soon. On a read you check the cache first. On a hit you return right away, and on a miss you fetch from the source and save a copy, usually evicting the least recently used entry. For example, a web server can keep rendered pages in memory instead of querying the database each time. I would not use one when the data changes constantly or must always be exact, like an account balance, because stale copies cause wrong answers, and invalidation adds complexity.",
+  "expect": {
+    "ranges": {
+      "relevance": [
+        4,
+        5
+      ],
+      "structure": [
+        4,
+        5
+      ],
+      "specificity": [
+        4,
+        5
+      ],
+      "language": [
+        4,
+        5
+      ]
+    },
+    "mustFlag": [],
+    "mustNotFlag": [
+      "shallow_explanation",
+      "off_topic",
+      "jargon_mismatch"
+    ],
+    "status": "valid",
+    "notes": "Definition, mechanism, example and limits, with no personal experience: specificity must not be marked down for that."
+  }
+}

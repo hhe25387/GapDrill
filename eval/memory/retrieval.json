@@ -1,0 +1,194 @@
+{
+  "about": "Fixed memories and labelled texts for the keyword retrieval in shared/memory.ts (related(), MIN_RELEVANCE 2, limit 3). Keywords are the ones the real AI wrote on 2026-11-19. 'relevant' is the correct answer, written before running: the item a coach would want to see for this question and answer. Free: no AI calls.",
+  "items": [
+    {
+      "id": "rhythm",
+      "title": "和同学用 Unity 做节奏游戏",
+      "keywords": [
+        "unity",
+        "rhythm game",
+        "teamwork",
+        "game development",
+        "beat detection",
+        "programming",
+        "demo"
+      ]
+    },
+    {
+      "id": "hci",
+      "title": "Five user interviews for a library app in HCI class",
+      "keywords": [
+        "hci",
+        "user interviews",
+        "user research",
+        "library app",
+        "search filters",
+        "usability",
+        "ux"
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Build a portfolio website for game projects",
+      "keywords": [
+        "portfolio",
+        "website",
+        "game",
+        "projects",
+        "planning"
+      ]
+    },
+    {
+      "id": "booking",
+      "title": "Campus gym booking tool in software engineering course",
+      "keywords": [
+        "booking",
+        "software engineering",
+        "user research",
+        "team project",
+        "web page",
+        "performance"
+      ]
+    },
+    {
+      "id": "intern",
+      "title": "游戏公司实习：关卡测试",
+      "keywords": [
+        "internship",
+        "game testing",
+        "qa",
+        "level design",
+        "bug reports"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "exact-rhythm",
+      "text": "Tell me about the rhythm game you built in Unity and the beat detection code.",
+      "relevant": [
+        "rhythm"
+      ]
+    },
+    {
+      "id": "exact-hci",
+      "text": "How did user interviews change the search filters in your library app?",
+      "relevant": [
+        "hci"
+      ]
+    },
+    {
+      "id": "synonym-usability",
+      "text": "Describe a time you tested a product with real users and changed it based on what they said.",
+      "relevant": [
+        "hci",
+        "booking"
+      ]
+    },
+    {
+      "id": "synonym-teamwork",
+      "text": "Tell me about working with classmates on a game where you owned one part.",
+      "relevant": [
+        "rhythm"
+      ]
+    },
+    {
+      "id": "synonym-qa",
+      "text": "Have you ever found and reported defects in software someone else wrote?",
+      "relevant": [
+        "intern"
+      ]
+    },
+    {
+      "id": "synonym-perf",
+      "text": "Tell me about a time you made a web app load faster.",
+      "relevant": [
+        "booking"
+      ]
+    },
+    {
+      "id": "plan-portfolio",
+      "text": "What are you working on next to show your game projects to employers?",
+      "relevant": [
+        "portfolio"
+      ]
+    },
+    {
+      "id": "one-shared-word",
+      "text": "Explain how a game loop works in an engine.",
+      "relevant": []
+    },
+    {
+      "id": "shared-generic-words",
+      "text": "Tell me about a project where you used research to make a decision.",
+      "relevant": [
+        "hci",
+        "booking"
+      ]
+    },
+    {
+      "id": "unrelated-cache",
+      "text": "When would you use a cache, and when would you avoid one? I would avoid it for a bank balance.",
+      "relevant": []
+    },
+    {
+      "id": "unrelated-conflict",
+      "text": "Tell me about a disagreement with a manager and how you resolved it.",
+      "relevant": []
+    },
+    {
+      "id": "unrelated-but-two-words",
+      "text": "Explain what a website's web page performance budget is to a non-technical person.",
+      "relevant": []
+    },
+    {
+      "id": "answer-mentions-rhythm",
+      "text": "Tell me about a hard bug. In my Unity rhythm game the beat timing drifted, so I fixed the detection code.",
+      "relevant": [
+        "rhythm"
+      ]
+    },
+    {
+      "id": "chinese-question",
+      "text": "讲一次你在游戏公司实习时发现问题的经历。",
+      "relevant": [
+        "intern"
+      ]
+    },
+    {
+      "id": "level-design",
+      "text": "What makes a good game level? Talk about a level you tested.",
+      "relevant": [
+        "intern"
+      ]
+    },
+    {
+      "id": "team-project-generic",
+      "text": "Tell me about a team project you are proud of.",
+      "relevant": [
+        "rhythm",
+        "booking"
+      ]
+    }
+  ],
+  "knownLimits": {
+    "synonym-usability": "missed: 'tested with real users' shares no keyword with 'user interviews' / 'user research'",
+    "synonym-teamwork": "missed: 'classmates' and 'owned one part' vs 'teamwork'; only 'game' is shared",
+    "synonym-qa": "missed: 'defects' vs 'bug reports', 'qa'",
+    "synonym-perf": "missed: 'load faster' vs 'performance'",
+    "shared-generic-words": "missed: only 'research' is shared, one word is below MIN_RELEVANCE 2",
+    "unrelated-but-two-words": "wrong match: 'web' and 'page' are shared with the booking tool, though the question is about a concept",
+    "answer-mentions-rhythm": "extra match: the answer shares 'game' and 'bug' with the internship's keywords",
+    "chinese-question": "missed: a Chinese question has no English words to match",
+    "team-project-generic": "missed: 'project' is a stop word, so only 'team' is shared, below MIN_RELEVANCE 2"
+  },
+  "measured": {
+    "date": "2026-11-19",
+    "cases": 16,
+    "relevantPairs": 15,
+    "found": 7,
+    "correct": 5,
+    "precision": 0.71,
+    "recall": 0.33
+  }
+}

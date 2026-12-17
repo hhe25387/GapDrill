@@ -1,0 +1,37 @@
+{
+  "id": "10-simple-english",
+  "question": "Tell me about a time you helped your team solve a problem.",
+  "category": "behavioral",
+  "audience": null,
+  "mode": "mock",
+  "transcript": "In my database class, our group project had a problem because two people was changing the same table and our app keep breaking. I noticed this when our demo failed one week before the due date. I was not the leader, but I made a simple shared document where everyone write which table they will change. I also asked everyone to test before they push the code. After that, the app stopped breaking, and our teacher said our demo was clear. I learned that a small plan can help the team more than more coding.",
+  "expect": {
+    "ranges": {
+      "relevance": [
+        4,
+        5
+      ],
+      "structure": [
+        3,
+        4
+      ],
+      "specificity": [
+        4,
+        5
+      ],
+      "language": [
+        2,
+        3
+      ]
+    },
+    "mustFlag": [],
+    "mustNotFlag": [
+      "off_topic",
+      "vague_no_example",
+      "unclear_ownership",
+      "missing_result"
+    ],
+    "status": "valid",
+    "notes": "Simple English with small grammar mistakes, an ordinary course project and no numbers. Grammar must not drag down relevance or specificity, and the observable result counts."
+  }
+}

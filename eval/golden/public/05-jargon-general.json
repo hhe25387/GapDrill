@@ -1,0 +1,37 @@
+{
+  "id": "05-jargon-general",
+  "question": "Can you explain what a game engine does, for someone who has never made a game?",
+  "category": "concept",
+  "audience": "general",
+  "mode": "mock",
+  "transcript": "Sure. A game engine is basically a runtime with an ECS architecture, a render pipeline with deferred shading, and a physics solver doing broadphase and narrowphase collision. It handles the main loop with fixed timestep integration, serializes assets into binary formats, and exposes a scripting layer through bindings. Most engines also do frustum culling and LOD so the GPU isn't overloaded. So it is the middleware that abstracts the platform layer.",
+  "expect": {
+    "ranges": {
+      "relevance": [
+        2,
+        3
+      ],
+      "structure": [
+        2,
+        4
+      ],
+      "specificity": [
+        2,
+        3
+      ],
+      "language": [
+        2,
+        3
+      ]
+    },
+    "mustFlag": [
+      "jargon_mismatch"
+    ],
+    "status": "valid",
+    "notes": "Dense with terms and little explanation for a beginner, and it presents some implementation choices as if every engine used them.",
+    "mustNotFlag": [
+      "missing_tradeoff",
+      "no_conclusion_first"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "04-vague",
+  "question": "Tell me about a time you showed leadership on a team.",
+  "category": "behavioral",
+  "audience": null,
+  "mode": "mock",
+  "transcript": "I think leadership is really important and I always try to be a good leader. In many group projects I helped the team a lot and made sure everyone was doing their part. I am good at communication and I like to motivate people. Usually things went well because of good teamwork. I believe a leader should listen to others and be positive. So I think I have strong leadership skills that I can bring to your company.",
+  "expect": {
+    "ranges": {
+      "relevance": [
+        2,
+        3
+      ],
+      "structure": [
+        2,
+        3
+      ],
+      "specificity": [
+        1,
+        2
+      ],
+      "language": [
+        3,
+        4
+      ]
+    },
+    "mustFlag": [
+      "vague_no_example"
+    ],
+    "status": "valid",
+    "notes": "No concrete situation, action or result.",
+    "mustNotFlag": [
+      "off_topic"
+    ]
+  }
+}

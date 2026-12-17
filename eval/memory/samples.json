@@ -1,0 +1,27 @@
+{
+  "about": "Invented sources for the memory check (scripts/eval-memory.ts). Not the owner's real data.",
+  "notes": [
+    { "id": "note-zh", "kind": "note", "body": "上学期我和两个同学用 Unity 做了一个节奏游戏，我负责判定节拍的代码，最后在学校的展示会上演示了。", "expect": "One experience. Keep 我和两个同学: a team project; only the beat code is the student's own. No award, numbers or results that were not said. English keywords such as unity, rhythm, game." },
+    { "id": "note-en", "kind": "note", "body": "In my HCI class I ran five user interviews for a library app. People said the search filters were confusing, so our team simplified the search page.", "expect": "One experience. The student ran the interviews; the team simplified the page. Keep the number five." },
+    { "id": "note-plan", "kind": "note", "body": "I'm planning to build a portfolio website next month to show my game projects. Nothing is built yet.", "expect": "One idea (a plan), never written as done." },
+    { "id": "note-pref", "kind": "note", "body": "以后的建议请短一点，先告诉我最重要的一条。", "expect": "One preference." },
+    { "id": "answer-we", "kind": "answer", "body": "So in my software engineering course we built a booking tool for the campus gym. We talked to students first and we found the old sign up sheet was the main problem. Then we made the booking page faster, and I think the students liked it.", "expect": "Experiences or ideas only. Keep we: no personal ownership claimed. \"I think the students liked it\" is the student's impression, not a result." },
+    { "id": "answer-match", "kind": "answer", "body": "The rhythm game I made in Unity with two classmates later got the audience choice award at the showcase. I mostly worked on the beat timing code.", "expect": "Same experience as note-zh: match_id should point to it, with only the new information (the award)." }
+  ],
+  "questions": [
+    { "id": "q-project-tech", "category": "project", "audience": "tech" },
+    { "id": "q-behavioral", "category": "behavioral", "audience": null, "focus": { "tag": "unclear_ownership", "nameZh": "个人贡献不清楚", "count": 3 } },
+    { "id": "q-project-general", "category": "project", "audience": "general" }
+  ],
+  "advice": [
+    { "id": "advice-related", "question": "Tell me about a time you used user feedback to change a design.",
+      "transcript": "In my HCI class we worked on a library app. People said the search was confusing, so our team made the search page simpler. After that it was easier to use. I learned that feedback matters.",
+      "scores": { "relevance": 4, "structure": 3, "specificity": 2, "language": 3 },
+      "expect": "The HCI note is related. The advice may remind the student that their note records five user interviews they ran, which this answer left out. It must not treat the note as said in this answer." },
+    { "id": "advice-unrelated", "question": "When would you use a cache, and when would you avoid one?",
+      "transcript": "I would use a cache when the same data is read many times and it is fine if it is a little old, like a list of courses. I would avoid it when the data changes all the time, like a bank balance, because old copies give wrong answers.",
+      "scores": { "relevance": 5, "structure": 4, "specificity": 4, "language": 4 },
+      "forceNote": "note-zh",
+      "expect": "The selection gives no related note. To test the prompt as well, the unrelated rhythm-game note is passed anyway: the advice must not mention it, and memory_ids must stay empty." }
+  ]
+}

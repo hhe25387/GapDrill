@@ -1,0 +1,36 @@
+{
+  "id": "01-clear-behavioral",
+  "question": "Tell me about a time you disagreed with a teammate. How did you handle it?",
+  "category": "behavioral",
+  "audience": null,
+  "mode": "mock",
+  "transcript": "The short answer is that I disagreed with a teammate about scope, and we settled it by testing both ideas. In my second-year game project, Sam wanted to add online multiplayer two weeks before the deadline. I thought it was too risky. Instead of arguing, I suggested we each build a one-day prototype. I built a local co-op version and Sam tried a networked one. The networked build kept desyncing, so we agreed to ship co-op. We finished on time, and our playtest score went from 3.1 to 4.2 out of 5. What I learned is to turn a disagreement into a small experiment instead of a debate.",
+  "expect": {
+    "ranges": {
+      "relevance": [
+        4,
+        5
+      ],
+      "structure": [
+        4,
+        5
+      ],
+      "specificity": [
+        4,
+        5
+      ],
+      "language": [
+        4,
+        5
+      ]
+    },
+    "mustFlag": [],
+    "mustNotFlag": [
+      "off_topic",
+      "vague_no_example",
+      "missing_result"
+    ],
+    "status": "valid",
+    "notes": "Clear STAR answer with conclusion first, personal action and a measurable result."
+  }
+}

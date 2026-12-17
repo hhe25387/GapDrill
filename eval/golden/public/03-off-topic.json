@@ -1,0 +1,36 @@
+{
+  "id": "03-off-topic",
+  "question": "Why do you want to work as a game designer?",
+  "category": "behavioral",
+  "audience": null,
+  "mode": "mock",
+  "transcript": "Well, I think the most important thing in software is testing. Last semester I wrote a lot of unit tests for a database class, and I learned how to use mocks and fixtures. Testing helps you find bugs early and it saves time later. I also like clean code and code reviews. My favorite language is Python because it is easy to read. So yes, testing is really important to me and I want to keep improving it.",
+  "expect": {
+    "ranges": {
+      "relevance": [
+        1,
+        2
+      ],
+      "structure": [
+        2,
+        4
+      ],
+      "specificity": [
+        1,
+        3
+      ],
+      "language": [
+        3,
+        4
+      ]
+    },
+    "mustFlag": [
+      "off_topic"
+    ],
+    "status": "valid",
+    "notes": "Never says why game design; talks about testing instead. Owner review: the owner reads the structure as about 3 (claim, support, takeaway, one jump). The model keeps scoring 2 because the opening does not answer the question; the owner accepted that after seeing it, so 2 to 4 all pass.",
+    "mustNotFlag": [
+      "missing_result"
+    ]
+  }
+}

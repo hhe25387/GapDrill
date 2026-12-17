@@ -1,0 +1,37 @@
+{
+  "id": "08-no-result",
+  "question": "Tell me about a project where you had to make a difficult design decision.",
+  "category": "project",
+  "audience": "design",
+  "mode": "mock",
+  "transcript": "In my interaction design course I redesigned the checkout flow of a campus food ordering app. The old flow had six screens, and users often gave up on the payment step. I ran three quick interviews and sketched two options: a single long page, or three short steps with a progress bar. I chose the three steps because people said a long form felt scary on a phone. Then I made a clickable prototype in Figma and showed it to my professor.",
+  "expect": {
+    "ranges": {
+      "relevance": [
+        4,
+        5
+      ],
+      "structure": [
+        3,
+        4
+      ],
+      "specificity": [
+        3,
+        4
+      ],
+      "language": [
+        4,
+        5
+      ]
+    },
+    "mustFlag": [
+      "missing_result"
+    ],
+    "status": "valid",
+    "notes": "Answers the design decision well (options, evidence, choice), but says nothing about what happened afterwards: no effect, feedback or validation. That is the gap, not \"no result at all\".",
+    "mustNotFlag": [
+      "missing_tradeoff",
+      "shallow_explanation"
+    ]
+  }
+}

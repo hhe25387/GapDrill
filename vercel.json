@@ -1,0 +1,18 @@
+{
+  "rewrites": [{ "source": "/((?!api/).*)", "destination": "/index.html" }],
+  "crons": [{ "path": "/api/cron/daily", "schedule": "30 11 * * *" }],
+  "functions": {
+    "api/interview/question.ts": { "maxDuration": 150 },
+    "api/interview/swap.ts": { "maxDuration": 150 },
+    "api/interview/evaluate.ts": { "maxDuration": 150 },
+    "api/interview/coach.ts": { "maxDuration": 150 },
+    "api/interview/evaluation.ts": { "maxDuration": 15 },
+    "api/interview/mode.ts": { "maxDuration": 15 },
+    "api/interview/takeover.ts": { "maxDuration": 15 },
+    "api/interview/submit.ts": { "maxDuration": 15 },
+    "api/takes/upload-url.ts": { "maxDuration": 15 },
+    "api/takes/confirm.ts": { "maxDuration": 15 },
+    "api/day/open.ts": { "maxDuration": 15 },
+    "api/cron/daily.ts": { "maxDuration": 15 }
+  }
+}

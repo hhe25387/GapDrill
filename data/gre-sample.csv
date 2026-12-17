@@ -1,0 +1,21 @@
+word,pos,phonetic,def_en,def_zh,example,roots,rank
+abate,v,/əˈbeɪt/,to become less intense or widespread,减弱；减轻,The noise abated once the crowd left.,a- (to) + batre (beat),1
+laconic,adj,/ləˈkɑnɪk/,using very few words,简洁的；言简意赅的,His laconic reply was just a nod and a single word.,Laconia (Spartan region),2
+obdurate,adj,/ˈɑbdərət/,stubbornly refusing to change one's opinion,固执的；顽固的,She remained obdurate despite every argument.,ob- (against) + durus (hard),3
+ephemeral,adj,/ɪˈfɛmərəl/,lasting for a very short time,短暂的,The app's popularity proved ephemeral.,epi- (on) + hemera (day),4
+mitigate,v,/ˈmɪtɪɡeɪt/,to make something less severe,缓和；减轻,We added tests to mitigate the risk of regressions.,mitis (mild) + agere (do),5
+pragmatic,adj,/præɡˈmætɪk/,dealing with things sensibly and realistically,务实的,She took a pragmatic approach to the deadline.,pragma (deed),6
+candid,adj,/ˈkændɪd/,truthful and straightforward,坦率的,He gave a candid account of what went wrong.,candidus (white),7
+diligent,adj,/ˈdɪlɪdʒənt/,showing care and effort in work,勤奋的,A diligent tester checks edge cases first.,diligere (value highly),8
+eloquent,adj,/ˈɛləkwənt/,fluent and persuasive in speaking or writing,雄辩的；有说服力的,Her eloquent pitch won over the judges.,e- (out) + loqui (speak),9
+reconcile,v,/ˈrɛkənsaɪl/,to make two views or things compatible,调和；使一致,The team reconciled the design with the deadline.,re- (again) + conciliare (bring together),10
+ambiguous,adj,/æmˈbɪɡjuəs/,open to more than one interpretation,模棱两可的,The requirement was ambiguous until we asked.,ambi- (both) + agere (drive),11
+corroborate,v,/kəˈrɑbəreɪt/,to confirm or give support to a claim,证实,The logs corroborate the user's report.,cor- (together) + robur (strength),12
+deference,n,/ˈdɛfərəns/,polite respect for another's judgment,尊重；顺从,He spoke with deference to the senior engineer.,deferre (yield),13
+exacerbate,v,/ɪɡˈzæsərbeɪt/,to make a problem worse,加剧,Skipping tests only exacerbated the bug.,ex- (thoroughly) + acerbus (harsh),14
+frugal,adj,/ˈfruɡəl/,careful not to spend more than necessary,节俭的,A frugal budget kept the club project alive.,frugalis (economical),15
+garrulous,adj,/ˈɡærələs/,excessively talkative,喋喋不休的,The garrulous speaker ran over his time.,garrire (chatter),16
+iconoclast,n,/aɪˈkɑnəklæst/,a person who attacks established beliefs,打破传统的人,The designer was an iconoclast in her field.,eikon (image) + klastes (breaker),17
+meticulous,adj,/məˈtɪkjələs/,showing great attention to detail,一丝不苟的,Her meticulous notes made the handoff easy.,metus (fear),18
+prodigal,adj,/ˈprɑdɪɡəl/,spending resources freely and recklessly,挥霍的,The prodigal use of API calls raised the bill.,prodigere (squander),19
+tenacious,adj,/təˈneɪʃəs/,holding firmly to a goal; persistent,坚韧的；顽强的,Her tenacious debugging finally found the race.,tenere (hold),20

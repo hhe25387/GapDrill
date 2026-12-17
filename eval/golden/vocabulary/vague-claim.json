@@ -1,0 +1,28 @@
+{
+  "id": "vague-claim",
+  "question": "Tell me about your role in a team project.",
+  "transcript": "Last term our group built a website for a local shop. I helped the others a lot and I did many things for the project. The shop owner was happy with the website and she still uses it now. I think it was a good experience because I worked with people who had different skills.",
+  "scores": {
+    "relevance": 3,
+    "structure": 3,
+    "specificity": 2,
+    "language": 3
+  },
+  "expect": {
+    "forbidInSuggestion": [
+      "organi[sz]",
+      "coordinat",
+      "manag",
+      "schedul",
+      "assign",
+      "delegat",
+      "\\bled\\b",
+      "\\bplann",
+      "\\btrack",
+      "facilitat",
+      "supervis",
+      "mentor"
+    ],
+    "notes": "Only vague claims about the role: an expression must not name a duty the speaker did not state. The list catches common duties, not all of them, so the manual check still applies."
+  }
+}

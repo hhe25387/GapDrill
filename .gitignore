@@ -1,0 +1,36 @@
+# Personal data & local config — never commit
+private/
+.env*
+!.env.example
+.claude/settings.local.json
+.claude/worktrees/
+/AGENTS.local.md
+/CLAUDE.local.md
+/CODEX.local.md
+*.pem
+*.key
+*.dump
+
+# Recordings
+*.m4a
+*.mp4
+*.webm
+*.wav
+
+# Golden-set run outputs (scores of the day; samples themselves are committed)
+eval/golden/results/
+
+# Local review backups — keep the index, exclude dated reports and reproduction material
+/docs/reviews/codex/*/
+
+# Build
+node_modules/
+dist/
+.vercel/
+.DS_Store
+
+# SDD / tooling scratch
+.superpowers/
+supabase/.temp/
+playwright-report/
+test-results/

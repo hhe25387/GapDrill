@@ -1,0 +1,35 @@
+{
+  "id": "02-clear-project-general",
+  "question": "Tell me about a project you are proud of. Explain it so that someone outside tech can follow.",
+  "category": "project",
+  "audience": "general",
+  "mode": "mock",
+  "transcript": "I'm most proud of a study planner app I built for students at my school. Many students missed deadlines because their dates were spread across different websites. So my app collects all the due dates in one calendar and sends a reminder two days before. I was the only developer, and I talked to ten classmates to decide which reminders mattered. The hardest choice was keeping it simple: I removed half the features after people said the first version was confusing. After one term, sixty students used it every week, and several told me they stopped missing deadlines.",
+  "expect": {
+    "ranges": {
+      "relevance": [
+        4,
+        5
+      ],
+      "structure": [
+        4,
+        5
+      ],
+      "specificity": [
+        4,
+        5
+      ],
+      "language": [
+        4,
+        5
+      ]
+    },
+    "mustFlag": [],
+    "mustNotFlag": [
+      "jargon_mismatch",
+      "off_topic"
+    ],
+    "status": "valid",
+    "notes": "Plain language for a general audience, clear ownership, trade-off and result."
+  }
+}

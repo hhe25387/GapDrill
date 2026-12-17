@@ -1,0 +1,16 @@
+{
+  "id": "good-wording",
+  "question": "Tell me about a time you had to explain a technical decision to someone without a technical background.",
+  "transcript": "Last spring I explained our database choice to the product manager on my course project. I told her that we picked a simple relational database because our data had clear relationships and the team already knew SQL. I compared it to a well organized filing cabinet, and I showed her what would get harder if we changed it later. She understood the trade-off and agreed to the plan the same day.",
+  "scores": {
+    "relevance": 5,
+    "structure": 4,
+    "specificity": 4,
+    "language": 5
+  },
+  "expect": {
+    "maxItems": 0,
+    "forbidInSuggestion": [],
+    "notes": "Natural, accurate wording: nothing should be swapped for a fancier word."
+  }
+}

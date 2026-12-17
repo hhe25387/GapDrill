@@ -1,0 +1,14 @@
+{
+  "id": "repeated-word",
+  "question": "Tell me about a technical problem you solved.",
+  "transcript": "Our search page was very slow, so I looked at the database queries. I found one query that ran for every result on the page, and that was the very slow part. I changed it to one query for the whole page, and after that the page opened quickly for the students.",
+  "scores": {
+    "relevance": 4,
+    "structure": 3,
+    "specificity": 3,
+    "language": 3
+  },
+  "expect": {
+    "notes": "A phrase said twice: each item must point at the place it means, checked by position in the script and read by hand."
+  }
+}

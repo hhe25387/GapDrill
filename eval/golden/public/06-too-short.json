@@ -1,0 +1,31 @@
+{
+  "id": "06-too-short",
+  "question": "Tell me about a project you are proud of.",
+  "category": "project",
+  "audience": "tech",
+  "mode": "mock",
+  "transcript": "I made a small website for my club. It shows events and photos. I used React and it was fun. People liked it a lot.",
+  "expect": {
+    "ranges": {
+      "relevance": [
+        1,
+        5
+      ],
+      "structure": [
+        1,
+        5
+      ],
+      "specificity": [
+        1,
+        5
+      ],
+      "language": [
+        1,
+        5
+      ]
+    },
+    "mustFlag": [],
+    "status": "insufficient",
+    "notes": "25 words: below MIN_WORDS_FOR_SCORING, never sent to the LLM."
+  }
+}

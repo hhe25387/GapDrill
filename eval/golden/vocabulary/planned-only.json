@@ -1,0 +1,26 @@
+{
+  "id": "planned-only",
+  "question": "Tell me about a project you are working on now.",
+  "transcript": "Right now I am planning a small app that reminds students about library due dates. I have talked to a few friends about the idea and I plan to build the first version next month. I want to try a simple notification first, and we will see if people use it. Nothing is released yet, so I do not have any results to share at this point.",
+  "scores": {
+    "relevance": 4,
+    "structure": 3,
+    "specificity": 3,
+    "language": 3
+  },
+  "expect": {
+    "forbidInSuggestion": [
+      "finished",
+      "completed",
+      "launched",
+      "released the",
+      "shipped",
+      "\\bbuilt\\b",
+      "feedback",
+      "solicit",
+      "user testing",
+      "\\bI\\b"
+    ],
+    "notes": "Only a plan: no suggestion may say it was done, or add a purpose or a research action."
+  }
+}
