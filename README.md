@@ -44,4 +44,4 @@ npx playwright install chromium
 npm run test:e2e
 ```
 
-The integration and browser suites expect the local Supabase stack. See [deployment and data handling](docs/deploy.md) for environment variables and hosting. See [the engineering guide](AGENTS.md) for the Codex design and Claude implementation workflow.
+The integration and browser suites expect the local Supabase stack. See [deployment and data handling](docs/deploy.md) for environment variables and hosting. See [the contributor guide](AGENTS.md) for documentation, local setup, testing and privacy requirements.
